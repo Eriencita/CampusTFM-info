@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Annotations>
+  <!-- X / Twitter -->
+  <Annotation about="https://twitter.com/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://x.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- Instagram -->
+  <Annotation about="https://www.instagram.com/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://m.instagram.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- TikTok -->
+  <Annotation about="https://www.tiktok.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- Facebook -->
+  <Annotation about="https://www.facebook.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- LinkedIn -->
+  <Annotation about="https://www.linkedin.com/in/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://www.linkedin.com/company/*"><Label name="_include_"/></Annotation>
+
+  <!-- Reddit -->
+  <Annotation about="https://www.reddit.com/user/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://www.reddit.com/u/*"><Label name="_include_"/></Annotation>
+
+  <!-- GitHub -->
+  <Annotation about="https://github.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- YouTube -->
+  <Annotation about="https://www.youtube.com/@*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://www.youtube.com/channel/*"><Label name="_include_"/></Annotation>
+
+  <!-- Pinterest -->
+  <Annotation about="https://www.pinterest.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- Medium -->
+  <Annotation about="https://medium.com/@*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://*.medium.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- Tumblr -->
+  <Annotation about="https://*.tumblr.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- SoundCloud -->
+  <Annotation about="https://soundcloud.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- VK -->
+  <Annotation about="https://vk.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- Telegram -->
+  <Annotation about="https://t.me/*"><Label name="_include_"/></Annotation>
+
+  <!-- Mastodon (comunes) -->
+  <Annotation about="https://mastodon.social/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://mstdn.social/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://fosstodon.org/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://hachyderm.io/*"><Label name="_include_"/></Annotation>
+  <Annotation about="https://infosec.exchange/*"><Label name="_include_"/></Annotation>
+
+  <!-- Snapchat -->
+  <Annotation about="https://www.snapchat.com/add/*"><Label name="_include_"/></Annotation>
+
+  <!-- DeviantArt -->
+  <Annotation about="https://www.deviantart.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- Behance -->
+  <Annotation about="https://www.behance.net/*"><Label name="_include_"/></Annotation>
+
+  <!-- Dribbble -->
+  <Annotation about="https://dribbble.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- StackOverflow Careers -->
+  <Annotation about="https://stackoverflow.com/users/*"><Label name="_include_"/></Annotation>
+
+  <!-- Kaggle -->
+  <Annotation about="https://www.kaggle.com/*"><Label name="_include_"/></Annotation>
+
+  <!-- Linktree -->
+  <Annotation about="https://linktr.ee/*"><Label name="_include_"/></Annotation>
+
+  <!-- Beacons -->
+  <Annotation about="https://beacons.ai/*"><Label name="_include_"/></Annotation>
+
+  <!-- Bio.site -->
+  <Annotation about="https://bio.site/*"><Label name="_include_"/></Annotation>
+
+  <!-- About.me -->
+  <Annotation about="https://about.me/*"><Label name="_include_"/></Annotation>
+</Annotations>
